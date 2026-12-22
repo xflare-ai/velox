@@ -103,6 +103,10 @@ if(VELOX_ENABLE_CXL)
   add_subdirectory(experimental/cxl)
 endif()
 
+if(VELOX_ENABLE_MEMTRAFFIC)
+  add_subdirectory(experimental/memtraffic)
+endif()
+
 if(${VELOX_BUILD_TESTING})
   add_subdirectory(tool)
 endif()

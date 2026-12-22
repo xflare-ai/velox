@@ -201,6 +201,11 @@ option(
 option(VELOX_ENABLE_PYTHON_CALL "Build the operator that runs Python functions" OFF)
 option(VELOX_ENABLE_TORCHWAVE "Build TorchWave experimental subsystem." OFF)
 option(VELOX_ENABLE_CXL "Build CXL experimental memory subsystem (Linux only)." OFF)
+option(
+  VELOX_ENABLE_MEMTRAFFIC
+  "Build the experimental attribution of memory traffic to operator calls."
+  OFF
+)
 
 # Explicitly force compilers to generate colored output. Compilers usually do
 # this by default if they detect the output is a terminal, but this assumption
